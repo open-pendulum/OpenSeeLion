@@ -1,0 +1,33 @@
+# Dependencies and application builds
+node_modules/
+/dist/
+/src-tauri/target/
+/src-tauri/gen/schemas/
+*.app/
+*.dmg
+
+# Local CMake builds and user settings
+/build/
+/out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeUserPresets.json
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+.openseelion/
+
+# Local credentials, logs, and editor settings
+.env*
+/.npmrc
+*.log
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.claude/
+.codex/
+.cursor/
+/.mcp.json

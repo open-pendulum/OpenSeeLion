@@ -1,0 +1,14 @@
+{
+  "identifier": "main",
+  "description": "Permissions for the local editor and the native project folder picker",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "core:window:allow-destroy",
+    "core:window:allow-minimize",
+    "core:window:allow-set-fullscreen",
+    "core:window:allow-start-dragging",
+    "dialog:allow-open"
+  ]
+}
